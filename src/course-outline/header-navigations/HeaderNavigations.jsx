@@ -9,6 +9,7 @@ import {
 } from '@openedx/paragon/icons'
 
 import messages from './messages'
+import { useNavigate } from 'react-router-dom'
 
 const HeaderNavigations = ({
   headerNavigationsActions,
@@ -22,6 +23,7 @@ const HeaderNavigations = ({
   const intl = useIntl()
   const { handleNewSection, handleReIndex, handleExpandAll, lmsLink } =
     headerNavigationsActions
+  const navigate = useNavigate()
 
   return (
     <nav className='header-navigations ml-auto'>
@@ -53,9 +55,7 @@ const HeaderNavigations = ({
         }
       >
         <Button
-          onClick={() =>
-            console.log('🚀 ~ file: HeaderNavigations.jsx:58 ~ Examenes:')
-          }
+          onClick={() => navigate('/examenes/')}
           disabled={errors?.outlineIndexApi}
         >
           Examenes
