@@ -55,7 +55,7 @@ const HeaderNavigations = ({
         }
       >
         <Button
-          onClick={() => navigate('/examenes/')}
+          onClick={() => navigate('examenes/')}
           disabled={errors?.outlineIndexApi}
         >
           Examenes
